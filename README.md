@@ -34,7 +34,7 @@ Logs: ln(), ( base )log( argument ) - base and argument are where to input the b
 Operators: ( )+( ) , ( )-( ) , ( )*( ) , ( )/( ) , ( )^( )
 
 IMPORTANT: Operators are NOT communitive. This means that you can't chain pluses, minuses, or times.
-For example, you cannot write 1*2*3. You must instead write either (1*2)*3 or 1*(2*3).
+For example, you cannot write 1\*2\*3. You must instead write either (1\*2)\*3 or 1\*(2\*3).
 
 Variable of Differentiation: x
 
